@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A clear-eyed second opinion before you buy the thing." />
+    <meta name="theme-color" content="#17182f" />
+    <title>Worth It? — A clearer way to decide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Worth It home">
+        <span class="wordmark-mark">?</span> worth it
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a class="nav-cta" href="#decision-desk">Try the calculator <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="kicker"><span>01</span> Your clear-eyed second opinion</p>
+          <h1>Before you buy<br />the <em>thing.</em></h1>
+          <p class="hero-intro">Know what it really costs—not just in dollars, but in time, flexibility, and the goals you care about.</p>
+          <a class="primary-button" href="#decision-desk">Run the numbers <span>↓</span></a>
+        </div>
+
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+          <div class="price-orb">
+            <span>THE QUESTION</span>
+            <strong>$48,000</strong>
+            <small>car</small>
+          </div>
+          <p class="orbit-note note-one">8 months<br />of take-home pay</p>
+          <p class="orbit-note note-two">$17,425<br />future value</p>
+          <span class="spark spark-one">✦</span>
+          <span class="spark spark-two">✦</span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Questions Worth It can answer">
+        <div class="ticker-track">
+          <span>CAN I AFFORD IT?</span><i>✦</i><span>WHAT AM I GIVING UP?</span><i>✦</i><span>SHOULD I WAIT?</span><i>✦</i><span>CAN I AFFORD IT?</span><i>✦</i><span>WHAT AM I GIVING UP?</span>
+        </div>
+      </section>
+
+      <section class="desk-wrap" id="decision-desk">
+        <div class="shell desk-heading">
+          <p class="kicker light"><span>02</span> The decision desk</p>
+          <div>
+            <h2>Let’s make this<br /><em>less complicated.</em></h2>
+            <p>Five honest inputs. One useful answer. Your information never leaves this page.</p>
+          </div>
+        </div>
+
+        <div class="shell calculator">
+          <form id="purchase-form" class="input-panel">
+            <div class="step-label"><span>YOUR NUMBERS</span><small>CAD</small></div>
+
+            <fieldset>
+              <legend>What are you thinking of buying?</legend>
+              <div class="choice-row">
+                <label class="choice">
+                  <input type="radio" name="type" value="car" checked />
+                  <span>Car</span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="type" value="luxury" />
+                  <span>Something nice</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <label class="field">
+              <span>Purchase price <small>Total purchase amount</small></span>
+              <span class="money-input"><i>$</i><input id="price" type="text" value="100,000" inputmode="numeric" aria-label="Purchase price in Canadian dollars" /></span>
+            </label>
+
+            <fieldset>
+              <legend>Where do you live?</legend>
+              <label class="select-wrap">
+                <select id="city">
+                  <option value="toronto">Toronto</option>
+                  <option value="vancouver">Vancouver</option>
+                  <option value="montreal">Montréal</option>
+                  <option value="calgary">Calgary</option>
+                  <option value="ottawa">Ottawa–Gatineau</option>
+                  <option value="edmonton">Edmonton</option>
+                  <option value="other">Elsewhere in Canada</option>
+                </select>
+                <span>⌄</span>
+              </label>
+            </fieldset>
+
+            <div class="field-pair">
+              <label class="field">
+                <span>Annual income <small>before tax</small></span>
+                <span class="money-input"><i>$</i><input id="income" class="formatted-money" type="text" value="95,000" inputmode="numeric" aria-label="Annual income before tax in Canadian dollars" /></span>
+              </label>
+              <label class="field">
+                <span>Monthly living expenses <small>Excluding debt payments</small></span>
+                <span class="money-input"><i>$</i><input id="expenses" class="formatted-money" type="text" value="3,200" inputmode="numeric" aria-label="Monthly living expenses in Canadian dollars" /></span>
+              </label>
+            </div>
+
+            <div class="field-pair">
+              <label class="field">
+                <span>Monthly debt payments <small>Minimum required payments</small></span>
+                <span class="money-input"><i>$</i><input id="debt" class="formatted-money" type="text" value="650" inputmode="numeric" aria-label="Monthly debt payments in Canadian dollars" /></span>
+              </label>
+              <label class="field">
+                <span>Liquid savings <small>Cash and accessible investments</small></span>
+                <span class="money-input"><i>$</i><input id="savings" class="formatted-money" type="text" value="65,000" inputmode="numeric" aria-label="Liquid savings in Canadian dollars" /></span>
+              </label>
+            </div>
+
+            <div class="field-pair">
+              <label class="field">
+                <span>Other net worth <small>Excluding liquid savings</small></span>
+                <span class="money-input"><i>$</i><input id="networth" class="formatted-money" type="text" value="150,000" inputmode="numeric" aria-label="Other net worth in Canadian dollars" /></span>
+              </label>
+              <label class="field">
+                <span>Your age <small>Used for your planning horizon</small></span>
+                <input id="age" class="plain-input" type="number" min="18" max="100" value="32" inputmode="numeric" />
+              </label>
+            </div>
+
+            <fieldset>
+              <legend>What matters most right now?</legend>
+              <label class="select-wrap">
+                <select id="goal">
+                  <option value="home">Buying a home</option>
+                  <option value="retirement">Building long-term wealth</option>
+                  <option value="freedom">More financial flexibility</option>
+                  <option value="enjoyment">Enjoying life right now</option>
+                </select>
+                <span>⌄</span>
+              </label>
+            </fieldset>
+
+            <button class="calculate-button" type="submit">Give me the honest answer <span>↗</span></button>
+          </form>
+
+          <section class="result-panel" aria-live="polite" aria-labelledby="verdict-heading">
+            <div class="result-topline">
+              <span>YOUR VERDICT</span>
+              <span id="result-number">#001</span>
+            </div>
+
+            <div class="score-wrap">
+              <div class="score-ring" id="score-ring">
+                <span id="score">68</span><small>/100</small>
+              </div>
+              <div>
+                <p id="verdict-label" class="verdict-label">A considered stretch</p>
+                <h3 id="verdict-heading">You can. But should you?</h3>
+              </div>
+            </div>
+
+            <p id="verdict-copy" class="verdict-copy">This car is within reach, but it would use most of the savings above your safety cushion. It works best if you can negotiate the price—or wait and save a little longer.</p>
+
+            <div class="metrics">
+              <article>
+                <span>CASH LEFT AFTER BUYING</span>
+                <strong id="income-ratio">$0</strong>
+                <small id="income-note">from liquid savings</small>
+              </article>
+              <article>
+                <span>5-YEAR OPPORTUNITY COST</span>
+                <strong id="opportunity-cost">$17,425</strong>
+                <small>potential growth at 6% annually</small>
+              </article>
+              <article>
+                <span>NET WORTH COMMITTED</span>
+                <strong id="goal-impact">47%</strong>
+                <small id="goal-note">of total current net worth</small>
+              </article>
+            </div>
+
+            <div class="recommendation">
+              <span>THE SMARTER MOVE</span>
+              <p id="recommendation">Aim for <strong>$36,000 or less</strong>, or add <strong>$12,000</strong> to savings before buying.</p>
+            </div>
+
+            <p class="disclaimer">A planning estimate, not financial advice. Taxes, financing, and personal circumstances can change the answer.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="how shell" id="how">
+        <div>
+          <p class="kicker"><span>03</span> What we measure</p>
+          <h2>Money decisions are<br /><em>life decisions.</em></h2>
+        </div>
+        <div class="principles">
+          <article><span>01</span><h3>Safety</h3><p>What remains after the purchase—and whether it protects you from the unexpected.</p></article>
+          <article><span>02</span><h3>Proportion</h3><p>How the price compares with your income, savings, debt, and stage of life.</p></article>
+          <article><span>03</span><h3>Possibility</h3><p>What the same money could become, and which future goal gets pushed back.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <a class="wordmark inverse" href="#top"><span class="wordmark-mark">?</span> worth it</a>
+        <p>Better questions.<br />Clearer choices.</p>
+        <span>© <span id="year"></span> Worth It</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
